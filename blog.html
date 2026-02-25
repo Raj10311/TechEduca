@@ -1,0 +1,182 @@
+<!Doctype html>
+<html lang="en">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Learning Website</title>
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;500;700;900&display=swap"
+    rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"
+    integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+
+<body>
+    <nav>
+        <img src="images/logo.svg">
+        <div class="navigation">
+            <ul class="active">
+                <i id="menu-close" class="fas fa-times"></i>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a class="active" href="blog.html">Blog</a></li>
+                <li><a href="course.html">Courses</a></li>
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+
+
+        </div>
+        <img id="menu-id" src="images/menu.png" alt="">
+    </nav>
+    <section id="about-home">
+        <h2>About TechEduca</h2>
+    </section>
+    <section id="blog-container">
+        <div class="blogs">
+            <div class="post">
+                <img src="images/b1.jpg" alt="">
+                <h3>Master Frontend Design from Scratch</h3>
+                <p>
+                    Start your journey into frontend development with a clear and
+                    beginner-friendly approach. Learn how HTML structures a webpage,
+                    how CSS designs it beautifully, and how JavaScript makes it
+                    interactive. Build real UI components and gain confidence
+                    by practicing with practical examples.
+                </p>
+                <a href="post.html">Read More</a>
+            </div>
+
+            <div class="post">
+                <img src="images/b2.jpg" alt="">
+                <h3>Build Responsive Websites Easily</h3>
+                <p>
+                    Understand how to create websites that look perfect on
+                    mobile, tablet, and desktop devices. Learn about Flexbox,
+                    Grid, and media queries in a simple way. Improve your layout
+                    skills and make modern, professional-looking designs
+                    without confusion.
+                </p>
+                <a href="post.html">Read More</a>
+            </div>
+
+            <div class="post">
+                <img src="images/b3.jpg" alt="">
+                <h3>JavaScript for Real Projects</h3>
+                <p>
+                    Move beyond theory and start building dynamic web applications.
+                    Learn how to handle events, manipulate the DOM, and connect
+                    with APIs. Step by step, you will create interactive features
+                    that make your websites smarter and more powerful.
+                </p>
+                <a href="post.html">Read More</a>
+            </div>
+            <div class="post">
+                <img src="images/b4.png" alt="">
+                <h3>Backend Development Made Simple</h3>
+                <p>
+                    Learn how servers work and how data is stored and managed.
+                    Understand the basics of databases, APIs, and authentication.
+                    Build simple backend projects step by step and connect them
+                    with your frontend to create complete web applications.
+                </p>
+                <a href="post.html">Read More</a>
+            </div>
+
+        </div>
+        <div class="cate">
+            <h2>Categories</h2>
+            <hr>
+            <a href="#">Web Development</a>
+            <hr>
+
+            <a href="#">App Development</a>
+            <hr>
+
+            <a href="#">Data Science</a>
+            <hr>
+
+            <a href="#">Cyber Security</a>
+            <hr>
+
+            <a href="#">Cloud Computing</a>
+            <hr>
+
+            <a href="#">Artificial Intelligence</a>
+            <hr>
+        </div>
+
+    </section>
+
+
+
+    <footer>
+        <div class="footer-col">
+            <h3>Products</h3>
+            <li>Manual Reputation</li>
+            <li>Power tools</li>
+            <li>Manage tools</li>
+            <li>Marketing service</li>
+
+        </div>
+        <div class="footer-col">
+            <h3>Courses</h3>
+            <li>Web Development</li>
+            <li>Data Science</li>
+            <li>Mobile App Development</li>
+            <li>UI / UX Design</li>
+        </div>
+
+        <div class="footer-col">
+            <h3>Resources</h3>
+            <li>Study Materials</li>
+            <li>Video Tutorials</li>
+            <li>Practice Exercises</li>
+            <li>Student Community</li>
+        </div>
+
+        <div class="footer-col">
+            <h3>Support</h3>
+            <li>Help Center</li>
+            <li>Contact Us</li>
+            <li>FAQs</li>
+            <li>Feedback</li>
+        </div>
+        <div class="footer-col">
+            <h3>News letter</h3>
+            <p>You can trust us we only send promo offers</p>
+            <div class="subscribe">
+                <input type="text" placeholder="your email address">
+                <a href="#" class="yellow">subscribe</a>
+            </div>
+
+        </div>
+        <div class="copyright">
+            <p>Copyright @2021 All right reserved </p>
+            <div class="pro-links">
+                <i class="fab fa-facebook"></i>
+                <i class="fab fa-instagram"></i>
+                <i class="fab fa-linkedin-in"></i>
+
+            </div>
+        </div>
+
+    </footer>
+    <script>
+        $('#menu-id').click(function () {
+            $('nav .navigation ul').addClass('active')
+
+        })
+        $('#menu-close').click(function () {
+            $('nav .navigation ul').removeClass('active')
+
+        })
+    </script>
+
+</body>
+
+
+</html>

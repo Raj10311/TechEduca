@@ -1,0 +1,169 @@
+<!Doctype html>
+<html lang="en">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Learning Website</title>
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;500;700;900&display=swap"
+    rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"
+    integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+
+<body>
+    <nav>
+        <img src="images/logo.svg">
+        <div class="navigation">
+            <ul class="active">
+                <i id="menu-close" class="fas fa-times"></i>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a class="active" href="blog.html">Blog</a></li>
+                <li><a href="course.html">Courses</a></li>
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+
+
+        </div>
+        <img id="menu-id" src="images/menu.png" alt="">
+    </nav>
+    <section id="blog-container">
+        <div class="blogs blogs-post">
+            <div class="post">
+                <img src="images/b1.jpg">
+                <h3>Learn Web Development in Easiest Way</h3>
+                <p>
+                    Learn web development in the easiest and most practical way with simple step by step guidance. Start
+                    by understanding how HTML is used to create the structure of a webpage and how CSS is used to design
+                    and style it beautifully. Then move to JavaScript to make your website interactive and dynamic.
+                    Instead of only learning theory, focus on building small real projects to improve your confidence.
+                    Practice daily and try to write code on your own without copying tutorials. Understand how layouts
+                    work using Flexbox and Grid to create responsive designs. Learn how to make websites that work
+                    smoothly on mobile, tablet, and desktop screens. Slowly move towards advanced topics like APIs and
+                    backend basics. With consistent practice and clear concepts, web development becomes easy and
+                    interesting. Anyone can master it with patience, regular coding, and smart learning.
+                </p>
+                <br><br>
+                <p>
+                    Web development can be learned in a very simple and practical way
+                    if you follow the right steps. First, understand how HTML is used
+                    to create the structure of a webpage, like headings, paragraphs,
+                    images, and links. Then learn CSS to style the webpage with colors,
+                    spacing, layouts, and responsive design. After that, move to JavaScript
+                    to make your website interactive and dynamic. Practice by building small
+
+                    projects instead of only watching tutorials. Try to write code by yourself
+                    to improve your confidence and logic. Learn how to design websites that
+                    work properly on mobile, tablet, and desktop screens. Focus on understanding
+                    concepts clearly instead of memorizing code. With daily practice and
+                    patience, web development becomes easy and interesting.
+                    Anyone can master it with consistent effort and smart learning.
+                </p>
+                <br><br>
+
+                <p>
+                    The easiest way to grow in web development is by learning step
+                    by step without rushing. Start with basic structure and gradually
+                    move to advanced topics like APIs and backend integration. Make
+                    mistakes and debug them because debugging improves your thinking skills.
+
+                    Try to recreate simple website designs to improve your layout skills.
+                    Learn how Flexbox and Grid help in arranging elements properly on a page.
+                    Understand how browsers calculate sizes, padding, and margins to avoid confusion.
+                    Practice regularly and revise old concepts to strengthen your foundation.
+                    Building real-world projects will help you understand how everything connects
+                    together. Keep improving daily and stay consistent in your learning journey.
+                </p>
+                <br><br>
+
+                <p>
+                    Web development becomes truly easy when you focus on practical implementation
+                    rather than only theory. Divide big topics into small parts and master them
+                    one by one. Create small components like buttons, cards, navigation bars,
+                    and forms to improve your UI skills. Learn how to make clean and readable
+                    code that is easy to maintain. Understand the importance of responsiveness
+                    and user experience while designing websites. Explore modern tools and frameworks
+                    only after your basics are strong. Stay patient and avoid comparing your progress
+                    with others. With proper planning, daily coding practice, and strong fundamentals,
+                    you can confidently build professional websites from scratch.
+                </p>
+                <a href ="#">Read Next</a>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <footer>
+        <div class="footer-col">
+            <h3>Products</h3>
+            <li>Manual Reputation</li>
+            <li>Power tools</li>
+            <li>Manage tools</li>
+            <li>Marketing service</li>
+
+        </div>
+        <div class="footer-col">
+            <h3>Courses</h3>
+            <li>Web Development</li>
+            <li>Data Science</li>
+            <li>Mobile App Development</li>
+            <li>UI / UX Design</li>
+        </div>
+
+        <div class="footer-col">
+            <h3>Resources</h3>
+            <li>Study Materials</li>
+            <li>Video Tutorials</li>
+            <li>Practice Exercises</li>
+            <li>Student Community</li>
+        </div>
+
+        <div class="footer-col">
+            <h3>Support</h3>
+            <li>Help Center</li>
+            <li>Contact Us</li>
+            <li>FAQs</li>
+            <li>Feedback</li>
+        </div>
+        <div class="footer-col">
+            <h3>News letter</h3>
+            <p>You can trust us we only send promo offers</p>
+            <div class="subscribe">
+                <input type="text" placeholder="your email address">
+                <a href="#" class="yellow">subscribe</a>
+            </div>
+
+        </div>
+        <div class="copyright">
+            <p>Copyright @2021 All right reserved </p>
+            <div class="pro-links">
+                <i class="fab fa-facebook"></i>
+                <i class="fab fa-instagram"></i>
+                <i class="fab fa-linkedin-in"></i>
+
+            </div>
+        </div>
+
+    </footer>
+    <script>
+        $('#menu-id').click(function () {
+            $('nav .navigation ul').addClass('active')
+
+        })
+        $('#menu-close').click(function () {
+            $('nav .navigation ul').removeClass('active')
+
+        })
+    </script>
+
+</body>
+
+
+</html>
